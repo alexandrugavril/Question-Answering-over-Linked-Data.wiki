@@ -25,6 +25,9 @@ Needs either the folder path to the Gate annotations xmls, or the pickle with th
 
 _e.g. Tagger.py  
 
-To Train the LSTM: 
+# lstm.py
 
-You need to install pytorch (Python 3.5)
+Prerequisites:
+pytorch (Python 3.5)
+
+run python lstm.py
